@@ -1,0 +1,1 @@
+Copy your original screenshots into this folder: topology, ping, traceroute, and web-server browser page.
