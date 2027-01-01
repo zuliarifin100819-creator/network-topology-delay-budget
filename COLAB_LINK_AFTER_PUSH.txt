@@ -1,0 +1,2 @@
+After uploading network_analysis.ipynb to the main branch, open this link:
+https://colab.research.google.com/github/zuliarifin100819-creator/network-topology-delay-budget/blob/main/network_analysis.ipynb
